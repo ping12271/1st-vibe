@@ -1,53 +1,49 @@
 import { useState } from 'react'
 import './App.css'
 
-function CatSvg() {
+function RabbitSvg() {
   return (
     <svg
       xmlns="http://www.w3.org/2000/svg"
-      viewBox="0 0 200 200"
+      viewBox="0 0 200 230"
       width="200"
-      height="200"
-      aria-label="고양이 일러스트"
+      height="230"
+      aria-label="토끼 일러스트"
     >
-      {/* 귀 (얼굴 뒤) */}
-      <polygon points="38,80 58,30 78,80" fill="#f4a261" />
-      <polygon points="122,80 142,30 162,80" fill="#f4a261" />
-      {/* 귀 안쪽 */}
-      <polygon points="45,75 58,42 71,75" fill="#ffcba4" />
-      <polygon points="129,75 142,42 155,75" fill="#ffcba4" />
+      {/* 긴 귀 왼쪽 */}
+      <ellipse cx="72" cy="52" rx="18" ry="46" fill="#e0e0e0" />
+      <ellipse cx="72" cy="52" rx="10" ry="38" fill="#bdbdbd" />
+      {/* 긴 귀 오른쪽 */}
+      <ellipse cx="128" cy="52" rx="18" ry="46" fill="#e0e0e0" />
+      <ellipse cx="128" cy="52" rx="10" ry="38" fill="#bdbdbd" />
 
       {/* 얼굴 */}
-      <circle cx="100" cy="115" r="70" fill="#fde8cf" />
+      <circle cx="100" cy="130" r="62" fill="#f5f5f5" />
+      <circle cx="100" cy="130" r="62" fill="none" stroke="#d0d0d0" strokeWidth="1.5" />
 
-      {/* 눈 흰자 */}
-      <ellipse cx="76" cy="100" rx="14" ry="16" fill="white" />
-      <ellipse cx="124" cy="100" rx="14" ry="16" fill="white" />
-      {/* 눈동자 */}
-      <ellipse cx="78" cy="102" rx="8" ry="12" fill="#2d2d2d" />
-      <ellipse cx="126" cy="102" rx="8" ry="12" fill="#2d2d2d" />
+      {/* 눈 */}
+      <circle cx="78" cy="116" r="10" fill="#2a2a2a" />
+      <circle cx="122" cy="116" r="10" fill="#2a2a2a" />
       {/* 눈 하이라이트 */}
-      <circle cx="82" cy="97" r="3" fill="white" />
-      <circle cx="130" cy="97" r="3" fill="white" />
+      <circle cx="82" cy="112" r="3.5" fill="white" />
+      <circle cx="126" cy="112" r="3.5" fill="white" />
 
       {/* 코 */}
-      <polygon points="100,122 94,130 106,130" fill="#e07b8a" />
+      <ellipse cx="100" cy="136" rx="6" ry="4" fill="#9e9e9e" />
       {/* 입 */}
-      <path d="M94,130 Q100,138 106,130" fill="none" stroke="#c05a6a" strokeWidth="1.5" strokeLinecap="round" />
-      <line x1="100" y1="130" x2="100" y2="134" stroke="#c05a6a" strokeWidth="1.5" strokeLinecap="round" />
+      <path d="M94,140 Q100,148 106,140" fill="none" stroke="#757575" strokeWidth="1.8" strokeLinecap="round" />
+      <line x1="100" y1="140" x2="100" y2="143" stroke="#757575" strokeWidth="1.8" strokeLinecap="round" />
 
       {/* 수염 왼쪽 */}
-      <line x1="30" y1="125" x2="88" y2="128" stroke="#bbb" strokeWidth="1.2" strokeLinecap="round" />
-      <line x1="30" y1="133" x2="88" y2="132" stroke="#bbb" strokeWidth="1.2" strokeLinecap="round" />
-      <line x1="35" y1="141" x2="88" y2="136" stroke="#bbb" strokeWidth="1.2" strokeLinecap="round" />
+      <line x1="28" y1="134" x2="90" y2="137" stroke="#bdbdbd" strokeWidth="1.2" strokeLinecap="round" />
+      <line x1="28" y1="142" x2="90" y2="142" stroke="#bdbdbd" strokeWidth="1.2" strokeLinecap="round" />
       {/* 수염 오른쪽 */}
-      <line x1="170" y1="125" x2="112" y2="128" stroke="#bbb" strokeWidth="1.2" strokeLinecap="round" />
-      <line x1="170" y1="133" x2="112" y2="132" stroke="#bbb" strokeWidth="1.2" strokeLinecap="round" />
-      <line x1="165" y1="141" x2="112" y2="136" stroke="#bbb" strokeWidth="1.2" strokeLinecap="round" />
+      <line x1="172" y1="134" x2="110" y2="137" stroke="#bdbdbd" strokeWidth="1.2" strokeLinecap="round" />
+      <line x1="172" y1="142" x2="110" y2="142" stroke="#bdbdbd" strokeWidth="1.2" strokeLinecap="round" />
 
       {/* 볼 홍조 */}
-      <ellipse cx="68" cy="118" rx="12" ry="7" fill="#f9b8c2" opacity="0.5" />
-      <ellipse cx="132" cy="118" rx="12" ry="7" fill="#f9b8c2" opacity="0.5" />
+      <ellipse cx="70" cy="130" rx="12" ry="7" fill="#9e9e9e" opacity="0.25" />
+      <ellipse cx="130" cy="130" rx="12" ry="7" fill="#9e9e9e" opacity="0.25" />
     </svg>
   )
 }
@@ -59,7 +55,7 @@ function App() {
     <>
       <section id="center">
         <div className="hero">
-          <CatSvg />
+          <RabbitSvg />
         </div>
         <div>
           <h1>Get started</h1>
